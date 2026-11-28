@@ -5,7 +5,7 @@
 
 Full-stack & mobile developer — MERN stack, Flutter, and applied AI/ML
 
-📍 Mumbai, India &nbsp;·&nbsp; 📧 shreya.dalvi210@gmail.com &nbsp;·&nbsp; 📱 +91-8779371565
+📍 Mumbai, India &nbsp;·&nbsp; 📧 shreya.dalvi210@gmail.com &nbsp;·&nbsp; 
 </div>
 
 <br>
