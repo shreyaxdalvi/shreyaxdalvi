@@ -40,11 +40,6 @@ impact.
 - Designed a responsive layout tailored to the food ordering and delivery experience
 - Worked directly with stakeholders to translate business requirements into a functioning product
 
-**PR & Marketing Intern — Colony (Skincare Brand)**
-- Handled public relations and marketing initiatives to support brand visibility
-- Coordinated outreach and promotional content to strengthen brand presence
-- Developed cross-functional communication skills working alongside marketing and design teams
-
 ## Featured project
 
 ### Project Sentinel — AML Detection & Escrow System
@@ -59,31 +54,6 @@ privacy-preserving fraud interception.
 
 <sub><samp>Python · FastAPI · PyTorch Geometric · XGBoost · Solidity · Hardhat · Circom · SnarkJS · Zero-Knowledge Proofs · Graph Neural Networks · Federated Learning · CI/CD</samp></sub>
 
-## Other projects
-
-**Blogify** — full-stack blog application
-<sub>MERN stack · Vercel & Render</sub>
-User authentication (JWT), blog creation/editing/deletion, clean mobile-first UI with Tailwind CSS, RESTful API + MongoDB storage, role-based access control between authors and readers.
-
-**ShopSmart** — e-commerce platform
-<sub>React.js, Node.js, Express, MongoDB, Stripe</sub>
-Product listing, cart, and Stripe payment system, admin dashboard, full-stack deployment and responsive design, order history and inventory tracking for admin users.
-
-**ChatVerse** — real-time chat app
-<sub>Node.js, Socket.IO, Express, React.js</sub>
-Real-time private and group chat, login, avatars & status indicators, hosted using Vercel & Firebase notifications, typing indicators and message read-receipts via WebSockets.
-
-<details>
-<summary>Additional MERN stack projects (practice clones)</summary>
-<br>
-
-- **Zerodha Clone** — trading platform UI: dashboard with watchlist, holdings, and order placement UI; simulated buy/sell order flow with MongoDB-backed order storage
-- **Zoom Clone** — video conferencing: real-time video/audio calling using WebRTC with room-based sessions; mute/camera toggle controls and in-call chat
-- **GitHub Clone** — code hosting UI: repository listing, file browser, and user authentication; basic issue-tracking interface backed by MongoDB
-- **GPT Clone** — AI chat interface: conversational chat UI integrated with an AI/LLM API for responses; persisted chat history and multi-session conversation management
-- **Wanderlust Clone** — travel/stay listings: property listing, search, and detail pages with image galleries; booking and review flow with MongoDB-backed listing data
-
-</details>
 
 ## Tech stack
 
