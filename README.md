@@ -99,11 +99,6 @@ Real-time private and group chat, login, avatars & status indicators, hosted usi
 
 **Tools** — Git & GitHub, Postman, VS Code, Netlify, Vercel, Render, Chrome DevTools, Figma, Thunder Client, CI/CD
 
-## Education
-
-**KJ Somaiya College of Engineering** — B.Tech in Computer Science & Business Systems, 2024
-**PACE Junior Science College** — Junior College
-**Villa Theresa High School** — Up to 10th grade
 
 ## Certifications
 
@@ -111,14 +106,4 @@ Real-time private and group chat, login, avatars & status indicators, hosted usi
 - Responsive Web Design — freeCodeCamp
 - Git & GitHub for Developers — Codecademy
 
-## Leadership
 
-**Joint General Secretary — e-CESA, KJSCE**
-Coordinate team activities and represent the association in cross-team initiatives at KJSCE.
-
-## Stats
-
-<img src="./assets/stats/hero.svg" width="460" alt="contribution total and weekly sparkline">
-<img src="./assets/stats/streak.svg" width="460" alt="current and longest contribution streaks">
-<img src="./assets/stats/langs.svg" width="460" alt="top languages by bytes">
-<img src="./assets/stats/year.svg" width="460" alt="the year, one character per day">
